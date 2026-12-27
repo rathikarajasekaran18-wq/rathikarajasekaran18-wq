@@ -172,6 +172,11 @@ Presented a research paper at the International Conference on Innovation, Strate
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
 </p>
+### 🐍 Contribution Activity
+
+<p>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
+</p>
 
 <p align="center">
   ⭐ Thank you for visiting my GitHub profile!
